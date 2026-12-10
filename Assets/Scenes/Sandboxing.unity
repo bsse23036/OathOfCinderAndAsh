@@ -439,8 +439,14 @@ MonoBehaviour:
   maxSpeed: 8
   acceleration: 60
   deceleration: 70
-  jumpForce: 10
+  jumpSpeed: 8
+  holdAcceleration: 20
+  maxHoldTime: 0.2
+  maxJumpSpeed: 14
+  releaseCut: 0.5
+  fallMultiplier: 2.2
   coyoteTime: 0.1
+  jumpBuffer: 0.12
 --- !u!1 &1215138340
 GameObject:
   m_ObjectHideFlags: 0

@@ -3,18 +3,31 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerController : MonoBehaviour
 {
+    [Header("Movement")]
     [SerializeField] float maxSpeed = 8f;
     [SerializeField] float acceleration = 60f;
     [SerializeField] float deceleration = 70f;
-    [SerializeField] float jumpForce = 10f, fallMultiplier = 2.2f;
+
+    [Header("Jump")]
+    [SerializeField] float jumpSpeed = 8f;          // instant upward speed on press (m/s)
+    [SerializeField] float heldGravityScale = 0.5f; // gravity multiplier while rising with Space held (1 = normal)
+    [SerializeField] float maxHoldTime = 0.35f;     // how long holding Space can extend the jump
+    [SerializeField] float maxJumpSpeed = 14f;      // hard cap on upward speed (m/s)
+    [SerializeField] float releaseCut = 0.5f;       // fraction of upward speed kept on release
+    [SerializeField] float fallMultiplier = 2.2f;   // gravity multiplier when falling or after release
     [SerializeField] float coyoteTime = 0.1f;
-    float jumpBuffer = 0.12f;
-    float lastGroundedTime = -1f, lastPressedTime = -1f;
+    [SerializeField] float jumpBuffer = 0.12f;
 
     Rigidbody2D rb;
     float moveInput;
-    bool jumpQueued;
     bool isGrounded;
+    bool jumpQueued;
+    bool jumpHeld;
+    bool jumpReleased;   // true on the frame Space goes up
+    bool isJumping;
+    bool jumpCut;        // true after releasing Space mid-rise, until the peak
+    float holdTimer;
+    float lastGroundedTime = -1f, lastPressedTime = -1f;
 
     void Awake()
     {
@@ -25,49 +38,92 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
         moveInput = Input.GetAxisRaw("Horizontal");
+        jumpHeld = Input.GetKey(KeyCode.Space);
 
-        if (!jumpQueued && isGrounded && rb.linearVelocity.y <=0f)
-        {
+        if (Input.GetKeyUp(KeyCode.Space))
+            jumpReleased = true;
+
+        if (!jumpQueued && isGrounded && rb.linearVelocity.y <= 0f)
             lastGroundedTime = Time.time;
-        }
 
-       if (Input.GetKeyDown(KeyCode.Space))
-        lastPressedTime = Time.time;
+        if (Input.GetKeyDown(KeyCode.Space))
+            lastPressedTime = Time.time;
 
-        // Current Time - Last Grounded Time = Aerial Time, or how much time the player has spent in the air
         bool canJump  = Time.time - lastGroundedTime <= coyoteTime;
         bool wantJump = Time.time - lastPressedTime  <= jumpBuffer;
         if (canJump && wantJump)
         {
             jumpQueued = true;
-            lastGroundedTime = lastPressedTime = -1f;  // used up
+            lastGroundedTime = lastPressedTime = -1f;
         }
     }
 
     void FixedUpdate()
     {
-        float currentX = rb.linearVelocity.x;
+        float dt = Time.fixedDeltaTime;
+
+        // Horizontal movement (force-based)
         float targetX = moveInput * maxSpeed;
-        float velocityDelta = targetX - currentX;
+        float velocityDelta = targetX - rb.linearVelocity.x;
 
         bool hasInput = Mathf.Abs(moveInput) > 0.001f;
         float rate = hasInput ? acceleration : deceleration;
 
         float desiredAccel = Mathf.Clamp(velocityDelta * rate, -rate * maxSpeed, rate * maxSpeed);
-
-        // ForceMode2D has no Acceleration mode, so multiply by mass to get the same behavior
         rb.AddForce(new Vector2(desiredAccel * rb.mass, 0f), ForceMode2D.Force);
 
+        // Start jump
         if (jumpQueued)
         {
-            Vector2 v = rb.linearVelocity;
-            rb.linearVelocity = new Vector2(v.x,0f);
-            rb.AddForce(Vector2.up * jumpForce, ForceMode2D.Impulse);
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpSpeed);
+            isJumping = true;
+            jumpCut = false;
+            holdTimer = 0f;
             jumpQueued = false;
         }
-        if (rb.linearVelocity.y < 0f)   // falling: pull harder
-        rb.AddForce(Physics2D.gravity * (fallMultiplier - 1f) * rb.mass,
-                    ForceMode2D.Force);
+
+        // Released Space while rising: cut the rise and switch to fast-fall gravity
+        if (jumpReleased)
+        {
+            if (isJumping && rb.linearVelocity.y > 0f)
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * releaseCut);
+                jumpCut = true;
+            }
+            isJumping = false;
+            jumpReleased = false;
+        }
+
+        // Variable height: ease gravity while Space is held during the rise
+        if (isJumping)
+        {
+            holdTimer += dt;
+
+            if (jumpHeld && holdTimer < maxHoldTime && rb.linearVelocity.y > 0f)
+            {
+                float gravityReduction = 1f - heldGravityScale;
+                rb.AddForce(Vector2.up * -Physics2D.gravity.y * rb.gravityScale * gravityReduction * rb.mass,
+                            ForceMode2D.Force);
+            }
+            else
+            {
+                isJumping = false;
+            }
+        }
+
+        // Hard cap on upward speed
+        if (rb.linearVelocity.y > maxJumpSpeed)
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, maxJumpSpeed);
+
+        // Once past the peak, the cut no longer matters
+        if (rb.linearVelocity.y <= 0f)
+            jumpCut = false;
+
+        // Fast fall: applies while falling, or while rising after releasing Space
+        bool fastGravity = rb.linearVelocity.y < 0f || jumpCut;
+        if (fastGravity)
+            rb.AddForce(Physics2D.gravity * rb.gravityScale * (fallMultiplier - 1f) * rb.mass,
+                        ForceMode2D.Force);
     }
 
     void OnCollisionStay2D(Collision2D collision)

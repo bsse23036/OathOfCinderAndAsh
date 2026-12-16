@@ -10,6 +10,8 @@ TagManager:
   - ExitDoor
   - Enemy
   - Hazard
+  - SecretWall
+  - SecretCore
   layers:
   - Default
   - TransparentFX

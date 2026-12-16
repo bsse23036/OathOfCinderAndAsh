@@ -16,6 +16,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: GB_ThermalNode_1 Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 8617306089984028096, guid: f9c29a010f7e51b46b55d093e76333e1, type: 3}
+      propertyPath: m_TagString
+      value: ThermalNode
+      objectReference: {fileID: 0}
     - target: {fileID: 8848435967524654687, guid: f9c29a010f7e51b46b55d093e76333e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: 1

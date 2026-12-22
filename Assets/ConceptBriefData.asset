@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58cac251db98393489f416a88092adf7, type: 3}
+  m_Name: ConceptBriefData
+  m_EditorClassIdentifier: Assembly-CSharp::ConceptBrief
+  oneSentenceConcept: Their raid took his village, so Arthur takes back the road
+    one blast at a time.
+  coreVerb: Blast
+  primaryCost: Visor Heat
+  levelCount: 5
+  primaryAesthetic: Challenge
+  secondaryAesthetic: Sensation
+  primaryPlayerType: Achiever
+  secondaryPlayerType: Explorer
+  levelLoopMinutesMin: 10
+  levelLoopMinutesMax: 20
+  baseMaxVisorHeat: 45
+  heatCapacitorBonus: 10
+  maxHeatCapacitorUpgrades: 3
+  standardBlastCost: 12
+  heatVentedPerNode: 25
+  baseMovementSpeed: 4
+  enableLinearLevelOrder: 1
+  enableLocalShortcuts: 1
+  abilityUnlockOrder:
+  - OpticBlast
+  - RecoilDash
+  - RicochetLens
+  - HeatCapacitor
+  enableOpenWorldMap: 0
+  enableInventoryCrafting: 0
+  enableDialogueSystem: 0
+  enableCustomBossAI: 0

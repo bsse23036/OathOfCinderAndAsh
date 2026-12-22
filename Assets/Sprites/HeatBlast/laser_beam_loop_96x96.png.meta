@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: 6e6d5f6f6d0bad548bb84da99181bca0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1253070608046008943
+    second: laser_beam_loop_96x96_0
+  - first:
+      213: -4203473601140431916
+    second: laser_beam_loop_96x96_1
+  - first:
+      213: 8509892796879509472
+    second: laser_beam_loop_96x96_2
+  - first:
+      213: 7507453664925248722
+    second: laser_beam_loop_96x96_3
+  - first:
+      213: -90368663367250816
+    second: laser_beam_loop_96x96_4
+  - first:
+      213: -8171783435459407343
+    second: laser_beam_loop_96x96_5
+  - first:
+      213: -9089077271883814991
+    second: laser_beam_loop_96x96_6
+  - first:
+      213: -5403541753888105487
+    second: laser_beam_loop_96x96_7
+  - first:
+      213: 5513870270155624497
+    second: laser_beam_loop_96x96_8
+  - first:
+      213: 4174931363850611017
+    second: laser_beam_loop_96x96_9
+  - first:
+      213: 4928889206463850465
+    second: laser_beam_loop_96x96_10
+  - first:
+      213: 243827201990495011
+    second: laser_beam_loop_96x96_11
+  - first:
+      213: -3415211421228274810
+    second: laser_beam_loop_96x96_12
+  - first:
+      213: -846425393353167256
+    second: laser_beam_loop_96x96_13
+  - first:
+      213: 3056825499629565030
+    second: laser_beam_loop_96x96_14
+  - first:
+      213: 2444053249127562242
+    second: laser_beam_loop_96x96_15
+  - first:
+      213: -1423421526383711988
+    second: laser_beam_loop_96x96_16
+  - first:
+      213: -521611513375971593
+    second: laser_beam_loop_96x96_17
+  - first:
+      213: 5895561398461671662
+    second: laser_beam_loop_96x96_18
+  - first:
+      213: 1133971858834203050
+    second: laser_beam_loop_96x96_19
+  - first:
+      213: -6064799384621837429
+    second: laser_beam_loop_96x96_20
+  - first:
+      213: -3091724950912489881
+    second: laser_beam_loop_96x96_21
+  - first:
+      213: -8480464542529869465
+    second: laser_beam_loop_96x96_22
+  - first:
+      213: 5788625200383666313
+    second: laser_beam_loop_96x96_23
+  - first:
+      213: 2247606224661359604
+    second: laser_beam_loop_96x96_24
+  - first:
+      213: 1660554609574344104
+    second: laser_beam_loop_96x96_25
+  - first:
+      213: 4418213965793770884
+    second: laser_beam_loop_96x96_26
+  - first:
+      213: 2571371146525330666
+    second: laser_beam_loop_96x96_27
+  - first:
+      213: -7460030105694706663
+    second: laser_beam_loop_96x96_28
+  - first:
+      213: 8823493523483185878
+    second: laser_beam_loop_96x96_29
+  - first:
+      213: 5360426392029412935
+    second: laser_beam_loop_96x96_30
+  - first:
+      213: -1288107464685890016
+    second: laser_beam_loop_96x96_31
+  - first:
+      213: 7575668180460298819
+    second: laser_beam_loop_96x96_32
+  - first:
+      213: 1765448813171840324
+    second: laser_beam_loop_96x96_33
+  - first:
+      213: 114472976536668061
+    second: laser_beam_loop_96x96_34
+  - first:
+      213: 1769962965812560471
+    second: laser_beam_loop_96x96_35
+  - first:
+      213: -6223747470557063859
+    second: laser_beam_loop_96x96_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 510
+        width: 75
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1955fe8cbe23c9ee0800000000000000
+      internalID: -1253070608046008943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_1
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 508
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3ea4dd7034aa5c0800000000000000
+      internalID: -4203473601140431916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_2
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 507
+        width: 74
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e798a25966391670800000000000000
+      internalID: 8509892796879509472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_3
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 506
+        width: 76
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dce2910555df2860800000000000000
+      internalID: 7507453664925248722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_4
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 519
+        width: 74
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c0b21fd22febef0800000000000000
+      internalID: -90368663367250816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_5
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 516
+        width: 78
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112550ce24ef79e80800000000000000
+      internalID: -8171783435459407343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_6
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 419
+        width: 78
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7e941906c1dd180800000000000000
+      internalID: -9089077271883814991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_7
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 418
+        width: 78
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fb128e6763c205b0800000000000000
+      internalID: -5403541753888105487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_8
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 421
+        width: 75
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13096360cc3358c40800000000000000
+      internalID: 5513870270155624497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 415
+        width: 74
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949e3f7a4f550f930800000000000000
+      internalID: 4174931363850611017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_10
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 436
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7e8807e9ee66440800000000000000
+      internalID: 4928889206463850465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_11
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 418
+        width: 77
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b88316c8f326300800000000000000
+      internalID: 243827201990495011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_12
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 420
+        width: 77
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68be4d49e4bba90d0800000000000000
+      internalID: -3415211421228274810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 417
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e605cd694e044f0800000000000000
+      internalID: -846425393353167256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 324
+        width: 76
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664b6cd98960c6a20800000000000000
+      internalID: 3056825499629565030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_15
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 325
+        width: 76
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c336e1b750be120800000000000000
+      internalID: 2444053249127562242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_16
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 324
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c092142d9adfe3ce0800000000000000
+      internalID: -1423421526383711988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_17
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 321
+        width: 73
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6a87a971dd2c8f0800000000000000
+      internalID: -521611513375971593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_18
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 321
+        width: 74
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee820da1bdd31d150800000000000000
+      internalID: 5895561398461671662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_19
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 318
+        width: 76
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa12a17c56dacbf00800000000000000
+      internalID: 1133971858834203050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_20
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 316
+        width: 74
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b839b95a71185dba0800000000000000
+      internalID: -6064799384621837429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_21
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 219
+        width: 77
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76626ada98cf715d0800000000000000
+      internalID: -3091724950912489881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_22
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 218
+        width: 76
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76926341e665f4a80800000000000000
+      internalID: -8480464542529869465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_23
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 227
+        width: 75
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9882eb643f3555050800000000000000
+      internalID: 5788625200383666313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_24
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 228
+        width: 77
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fba5e7f3f9113f10800000000000000
+      internalID: 2247606224661359604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_25
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 229
+        width: 77
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5f0d19e997b0710800000000000000
+      internalID: 1660554609574344104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_26
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 228
+        width: 76
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48dbec47136a05d30800000000000000
+      internalID: 4418213965793770884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_27
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 132
+        width: 75
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecc45e1f685fa320800000000000000
+      internalID: 2571371146525330666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 130
+        width: 77
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914e850d426a87890800000000000000
+      internalID: -7460030105694706663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_29
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 127
+        width: 77
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2dc295c98537a70800000000000000
+      internalID: 8823493523483185878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_30
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74eba8d176f046a40800000000000000
+      internalID: 5360426392029412935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_31
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 134
+        width: 74
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0265ed6e519bf1ee0800000000000000
+      internalID: -1288107464685890016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_32
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 133
+        width: 77
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342e090921e222960800000000000000
+      internalID: 7575668180460298819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_33
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 134
+        width: 75
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4451e328752208810800000000000000
+      internalID: 1765448813171840324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_34
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 129
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9789dec090b69100800000000000000
+      internalID: 114472976536668061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_35
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 36
+        width: 76
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752cad290fb209810800000000000000
+      internalID: 1769962965812560471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser_beam_loop_96x96_36
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 33
+        width: 74
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45d5bd76aec0a9a0800000000000000
+      internalID: -6223747470557063859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      laser_beam_loop_96x96_0: -1253070608046008943
+      laser_beam_loop_96x96_1: -4203473601140431916
+      laser_beam_loop_96x96_10: 4928889206463850465
+      laser_beam_loop_96x96_11: 243827201990495011
+      laser_beam_loop_96x96_12: -3415211421228274810
+      laser_beam_loop_96x96_13: -846425393353167256
+      laser_beam_loop_96x96_14: 3056825499629565030
+      laser_beam_loop_96x96_15: 2444053249127562242
+      laser_beam_loop_96x96_16: -1423421526383711988
+      laser_beam_loop_96x96_17: -521611513375971593
+      laser_beam_loop_96x96_18: 5895561398461671662
+      laser_beam_loop_96x96_19: 1133971858834203050
+      laser_beam_loop_96x96_2: 8509892796879509472
+      laser_beam_loop_96x96_20: -6064799384621837429
+      laser_beam_loop_96x96_21: -3091724950912489881
+      laser_beam_loop_96x96_22: -8480464542529869465
+      laser_beam_loop_96x96_23: 5788625200383666313
+      laser_beam_loop_96x96_24: 2247606224661359604
+      laser_beam_loop_96x96_25: 1660554609574344104
+      laser_beam_loop_96x96_26: 4418213965793770884
+      laser_beam_loop_96x96_27: 2571371146525330666
+      laser_beam_loop_96x96_28: -7460030105694706663
+      laser_beam_loop_96x96_29: 8823493523483185878
+      laser_beam_loop_96x96_3: 7507453664925248722
+      laser_beam_loop_96x96_30: 5360426392029412935
+      laser_beam_loop_96x96_31: -1288107464685890016
+      laser_beam_loop_96x96_32: 7575668180460298819
+      laser_beam_loop_96x96_33: 1765448813171840324
+      laser_beam_loop_96x96_34: 114472976536668061
+      laser_beam_loop_96x96_35: 1769962965812560471
+      laser_beam_loop_96x96_36: -6223747470557063859
+      laser_beam_loop_96x96_4: -90368663367250816
+      laser_beam_loop_96x96_5: -8171783435459407343
+      laser_beam_loop_96x96_6: -9089077271883814991
+      laser_beam_loop_96x96_7: -5403541753888105487
+      laser_beam_loop_96x96_8: 5513870270155624497
+      laser_beam_loop_96x96_9: 4174931363850611017
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

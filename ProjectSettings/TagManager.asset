@@ -8,6 +8,10 @@ TagManager:
   - CoolantVent
   - Reflector
   - ExitDoor
+  - Enemy
+  - Hazard
+  - SecretWall
+  - SecretCore
   layers:
   - Default
   - TransparentFX
@@ -15,9 +19,9 @@ TagManager:
   - 
   - Water
   - UI
+  - Ground
+  - ExitDoor
   - Enemy
-  - 
-  - 
   - 
   - 
   - 

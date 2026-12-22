@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 4405868812422550492}
   - component: {fileID: 1630977926487046829}
   - component: {fileID: 8299698229242522586}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: GB_ExitDoor
   m_TagString: ExitDoor
   m_Icon: {fileID: 0}
@@ -149,7 +149,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3327758362478346813}
   - component: {fileID: 7383842071647191750}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: DoorTrigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}

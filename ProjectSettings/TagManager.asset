@@ -12,6 +12,8 @@ TagManager:
   - Hazard
   - SecretWall
   - SecretCore
+  - CoolantPad
+  - ThermalVent
   layers:
   - Default
   - TransparentFX

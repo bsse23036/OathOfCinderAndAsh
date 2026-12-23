@@ -786,6 +786,8 @@ MonoBehaviour:
   fallMultiplier: 2.2
   coyoteTime: 0.1
   jumpBuffer: 0.12
+  animator: {fileID: 1962013199}
+  spriteRenderer: {fileID: 1962013195}
 --- !u!50 &1962013198
 Rigidbody2D:
   serializedVersion: 5

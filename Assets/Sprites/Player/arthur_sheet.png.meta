@@ -1,0 +1,3562 @@
+fileFormatVersion: 2
+guid: b43e7d63f762d8b47b399f52cf909261
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1350888424833731170
+    second: arthur_sheet_0
+  - first:
+      213: -7793193114704712341
+    second: arthur_sheet_1
+  - first:
+      213: -3323759386556262469
+    second: arthur_sheet_2
+  - first:
+      213: -218928466907190826
+    second: arthur_sheet_3
+  - first:
+      213: -1820271347439051448
+    second: arthur_sheet_4
+  - first:
+      213: 4087412430711528682
+    second: arthur_sheet_5
+  - first:
+      213: -4840439310223867480
+    second: arthur_sheet_6
+  - first:
+      213: 5622465966224018500
+    second: arthur_sheet_7
+  - first:
+      213: -635924383913533309
+    second: arthur_sheet_8
+  - first:
+      213: -3690584367766367280
+    second: arthur_sheet_9
+  - first:
+      213: -5327577644697381890
+    second: arthur_sheet_10
+  - first:
+      213: 365157650604160002
+    second: arthur_sheet_11
+  - first:
+      213: 603762465631502687
+    second: arthur_sheet_12
+  - first:
+      213: 7553611914791216386
+    second: arthur_sheet_13
+  - first:
+      213: 9097342216297733587
+    second: arthur_sheet_14
+  - first:
+      213: 3952156941709121536
+    second: arthur_sheet_15
+  - first:
+      213: 1050176953309679486
+    second: arthur_sheet_16
+  - first:
+      213: -1538978825067959069
+    second: arthur_sheet_17
+  - first:
+      213: -3555340898482192254
+    second: arthur_sheet_18
+  - first:
+      213: -6969924841524793949
+    second: arthur_sheet_19
+  - first:
+      213: 5013547305655399807
+    second: arthur_sheet_20
+  - first:
+      213: 8133945659454276335
+    second: arthur_sheet_21
+  - first:
+      213: 1856863818488725501
+    second: arthur_sheet_22
+  - first:
+      213: 3664091757486065254
+    second: arthur_sheet_23
+  - first:
+      213: -7467674614898774897
+    second: arthur_sheet_24
+  - first:
+      213: -345509933883416991
+    second: arthur_sheet_25
+  - first:
+      213: 6187254688941244061
+    second: arthur_sheet_26
+  - first:
+      213: 617923858192252142
+    second: arthur_sheet_27
+  - first:
+      213: -7836004876852993730
+    second: arthur_sheet_28
+  - first:
+      213: -485433772575763273
+    second: arthur_sheet_29
+  - first:
+      213: -7365359136577007171
+    second: arthur_sheet_30
+  - first:
+      213: -939724944316327144
+    second: arthur_sheet_31
+  - first:
+      213: -2498867536637199621
+    second: arthur_sheet_32
+  - first:
+      213: 4255457654527729932
+    second: arthur_sheet_33
+  - first:
+      213: -777941652538704825
+    second: arthur_sheet_34
+  - first:
+      213: -1470259628432655550
+    second: arthur_sheet_35
+  - first:
+      213: -7486560021609753300
+    second: arthur_sheet_36
+  - first:
+      213: -8435897004231124703
+    second: arthur_sheet_37
+  - first:
+      213: 8457696813738611609
+    second: arthur_sheet_38
+  - first:
+      213: 1627442332276286601
+    second: arthur_sheet_39
+  - first:
+      213: -6152718623603824769
+    second: arthur_sheet_40
+  - first:
+      213: 8227389968982128323
+    second: arthur_sheet_41
+  - first:
+      213: -7594585982084701821
+    second: arthur_sheet_42
+  - first:
+      213: 5634489586030234057
+    second: arthur_sheet_43
+  - first:
+      213: 8364443465916879846
+    second: arthur_sheet_44
+  - first:
+      213: -5417656306742858665
+    second: arthur_sheet_45
+  - first:
+      213: 3004405708602769379
+    second: arthur_sheet_46
+  - first:
+      213: 6320602261964500013
+    second: arthur_sheet_47
+  - first:
+      213: -755601153557021441
+    second: arthur_sheet_48
+  - first:
+      213: -3946222192892042569
+    second: arthur_sheet_49
+  - first:
+      213: 6909449230138548085
+    second: arthur_sheet_50
+  - first:
+      213: 6126628632584211396
+    second: arthur_sheet_51
+  - first:
+      213: 2461378252517754194
+    second: arthur_sheet_52
+  - first:
+      213: 8023343982358425845
+    second: arthur_sheet_53
+  - first:
+      213: -1191620996359048602
+    second: arthur_sheet_54
+  - first:
+      213: 7971699236514736673
+    second: arthur_sheet_55
+  - first:
+      213: -241618502189658037
+    second: arthur_sheet_56
+  - first:
+      213: -1982739607316486125
+    second: arthur_sheet_57
+  - first:
+      213: 2225893400500437736
+    second: arthur_sheet_58
+  - first:
+      213: 5273847623880174725
+    second: arthur_sheet_59
+  - first:
+      213: -1356090674914698034
+    second: arthur_sheet_60
+  - first:
+      213: -6577854568193206782
+    second: arthur_sheet_61
+  - first:
+      213: 5946015342808405468
+    second: arthur_sheet_62
+  - first:
+      213: -2019518130209678299
+    second: arthur_sheet_63
+  - first:
+      213: 2180956959850108829
+    second: arthur_sheet_64
+  - first:
+      213: 5444597873496711694
+    second: arthur_sheet_65
+  - first:
+      213: 1456566364957628903
+    second: arthur_sheet_66
+  - first:
+      213: 6818424149947164490
+    second: arthur_sheet_67
+  - first:
+      213: 4784335353424455424
+    second: arthur_sheet_68
+  - first:
+      213: -4707019672834436461
+    second: arthur_sheet_69
+  - first:
+      213: -6693041849997825784
+    second: arthur_sheet_70
+  - first:
+      213: -4835464704623357878
+    second: arthur_sheet_71
+  - first:
+      213: -446472462547044872
+    second: arthur_sheet_72
+  - first:
+      213: 6153606043461981744
+    second: arthur_sheet_73
+  - first:
+      213: 2394305112547705100
+    second: arthur_sheet_74
+  - first:
+      213: -6764372539369754034
+    second: arthur_sheet_75
+  - first:
+      213: -8745645776007845873
+    second: arthur_sheet_76
+  - first:
+      213: 2344213115890723887
+    second: arthur_sheet_77
+  - first:
+      213: -6269498967972579095
+    second: arthur_sheet_78
+  - first:
+      213: 2285658821351134370
+    second: arthur_sheet_79
+  - first:
+      213: -3398435062425042395
+    second: arthur_sheet_80
+  - first:
+      213: -6312963411459526321
+    second: arthur_sheet_81
+  - first:
+      213: -2959000606749316689
+    second: arthur_sheet_82
+  - first:
+      213: -4932138622284086918
+    second: arthur_sheet_83
+  - first:
+      213: 3469775380728270863
+    second: arthur_sheet_84
+  - first:
+      213: -8659782133276300714
+    second: arthur_sheet_85
+  - first:
+      213: 3830074733417654820
+    second: arthur_sheet_86
+  - first:
+      213: -411911550644207064
+    second: arthur_sheet_87
+  - first:
+      213: -646903210745210726
+    second: arthur_sheet_88
+  - first:
+      213: -5079521556518998750
+    second: arthur_sheet_89
+  - first:
+      213: 3336866147054333069
+    second: arthur_sheet_90
+  - first:
+      213: 8013177060835261631
+    second: arthur_sheet_91
+  - first:
+      213: -7354309961870000887
+    second: arthur_sheet_92
+  - first:
+      213: -8047104086811645460
+    second: arthur_sheet_93
+  - first:
+      213: -8752946819689005557
+    second: arthur_sheet_94
+  - first:
+      213: -1646119012042010297
+    second: arthur_sheet_95
+  - first:
+      213: -8654182985687902670
+    second: arthur_sheet_96
+  - first:
+      213: 3618548236220792590
+    second: arthur_sheet_97
+  - first:
+      213: -8719526152614209261
+    second: arthur_sheet_98
+  - first:
+      213: 2368921522239767454
+    second: arthur_sheet_99
+  - first:
+      213: 5353707932940782746
+    second: arthur_sheet_100
+  - first:
+      213: 5711719820377831972
+    second: arthur_sheet_101
+  - first:
+      213: 3354656054685108298
+    second: arthur_sheet_102
+  - first:
+      213: -6390087213624124662
+    second: arthur_sheet_103
+  - first:
+      213: 8704012280730227024
+    second: arthur_sheet_104
+  - first:
+      213: 1699661596198182216
+    second: arthur_sheet_105
+  - first:
+      213: 669238638101886446
+    second: arthur_sheet_106
+  - first:
+      213: 5705040722073590591
+    second: arthur_sheet_107
+  - first:
+      213: -1772117343061696177
+    second: arthur_sheet_108
+  - first:
+      213: 7020118235181417211
+    second: arthur_sheet_109
+  - first:
+      213: 5183267689197010429
+    second: arthur_sheet_110
+  - first:
+      213: 9102416265345417915
+    second: arthur_sheet_111
+  - first:
+      213: 659110286610713974
+    second: arthur_sheet_112
+  - first:
+      213: 5116367105574676743
+    second: arthur_sheet_113
+  - first:
+      213: 9041573897959618064
+    second: arthur_sheet_114
+  - first:
+      213: 1874036043860924912
+    second: arthur_sheet_115
+  - first:
+      213: 5916862066654942414
+    second: arthur_sheet_116
+  - first:
+      213: -2646431589325767272
+    second: arthur_sheet_117
+  - first:
+      213: -6535094780005221969
+    second: arthur_sheet_118
+  - first:
+      213: -8529907410472773213
+    second: arthur_sheet_119
+  - first:
+      213: -4683165753245348749
+    second: arthur_sheet_120
+  - first:
+      213: -3169973017884767731
+    second: arthur_sheet_121
+  - first:
+      213: -7028082597192968808
+    second: arthur_sheet_122
+  - first:
+      213: 6544687925959847901
+    second: arthur_sheet_123
+  - first:
+      213: 986191339772943716
+    second: arthur_sheet_124
+  - first:
+      213: -8032693448379278821
+    second: arthur_sheet_125
+  - first:
+      213: 2334835251826011179
+    second: arthur_sheet_126
+  - first:
+      213: 6028441737038694189
+    second: arthur_sheet_127
+  - first:
+      213: 1381256417937295404
+    second: arthur_sheet_128
+  - first:
+      213: 6505558926318924672
+    second: arthur_sheet_129
+  - first:
+      213: -356089214635917732
+    second: arthur_sheet_130
+  - first:
+      213: 5904988866627073671
+    second: arthur_sheet_131
+  - first:
+      213: -231388590761845896
+    second: arthur_sheet_132
+  - first:
+      213: 8490242370268055368
+    second: arthur_sheet_133
+  - first:
+      213: -6604816733830150153
+    second: arthur_sheet_134
+  - first:
+      213: -8751735417855239960
+    second: arthur_sheet_135
+  - first:
+      213: -7585751047051089389
+    second: arthur_sheet_136
+  - first:
+      213: 8755376489946914297
+    second: arthur_sheet_137
+  - first:
+      213: -8712730734531082275
+    second: arthur_sheet_138
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arthur_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ac6657dd15fb210800000000000000
+      internalID: 1350888424833731170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d610cf62409d390800000000000000
+      internalID: -7793193114704712341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7917da272afd1d0800000000000000
+      internalID: -3323759386556262469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9a6c228b536fcf0800000000000000
+      internalID: -218928466907190826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84dd21d8ad81db6e0800000000000000
+      internalID: -1820271347439051448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aec931f13f769b830800000000000000
+      internalID: 4087412430711528682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a10545d71e43dcb0800000000000000
+      internalID: -4840439310223867480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c8186d103070e40800000000000000
+      internalID: 5622465966224018500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38023d0642ebc27f0800000000000000
+      internalID: -635924383913533309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d31da1321968ccc0800000000000000
+      internalID: -3690584367766367280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3108edb54a016b0800000000000000
+      internalID: -5327577644697381890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 3520
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204f643d2fc411500800000000000000
+      internalID: 365157650604160002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f510eac73cef06800800000000000000
+      internalID: 603762465631502687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_13
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205e9480402d3d860800000000000000
+      internalID: 7553611914791216386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_14
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd5792cb80404e70800000000000000
+      internalID: 9097342216297733587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_15
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0089a2f8cc1e8d630800000000000000
+      internalID: 3952156941709121536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f435dff5af29e00800000000000000
+      internalID: 1050176953309679486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_17
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ece9f699e274aae0800000000000000
+      internalID: -1538978825067959069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_18
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2800d823a44e8aec0800000000000000
+      internalID: -3555340898482192254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_19
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad6ebde84ad54f90800000000000000
+      internalID: -6969924841524793949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_20
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75f43a26b2b39540800000000000000
+      internalID: 5013547305655399807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_21
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe24a165b7491e070800000000000000
+      internalID: 8133945659454276335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_22
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dffbb490ec7e4c910800000000000000
+      internalID: 1856863818488725501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_23
+      rect:
+        serializedVersion: 2
+        x: 2816
+        y: 3360
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666c46d4a0879d230800000000000000
+      internalID: 3664091757486065254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ca1c0d08d7d5890800000000000000
+      internalID: -7467674614898774897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_25
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16e9284bb80843bf0800000000000000
+      internalID: -345509933883416991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_26
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9e763dab5b8dd550800000000000000
+      internalID: 6187254688941244061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_27
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecb9c1a97e439800800000000000000
+      internalID: 617923858192252142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_28
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31e2f8d41be04390800000000000000
+      internalID: -7836004876852993730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_29
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4d4a74e846349f0800000000000000
+      internalID: -485433772575763273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_30
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1562d73ecf8c990800000000000000
+      internalID: -7365359136577007171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_31
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 3200
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b937b542d65f2f0800000000000000
+      internalID: -939724944316327144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3040
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfafbf9073d325dd0800000000000000
+      internalID: -2498867536637199621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2880
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01a7deb03c6e0b30800000000000000
+      internalID: 4255457654527729932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_34
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2880
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c337050323435f0800000000000000
+      internalID: -777941652538704825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_35
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2880
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b7caf58a6989be0800000000000000
+      internalID: -1470259628432655550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_36
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2880
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c255f4a63556a1890800000000000000
+      internalID: -7486560021609753300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_37
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2720
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1299505be5cadea80800000000000000
+      internalID: -8435897004231124703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_38
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2720
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993d7d8f076cf5570800000000000000
+      internalID: 8457696813738611609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_39
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2720
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984e2cbbd26d59610800000000000000
+      internalID: 1627442332276286601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_40
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2720
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77e925a2072d9aa0800000000000000
+      internalID: -6152718623603824769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_41
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2560
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6bac1169f8d2270800000000000000
+      internalID: 8227389968982128323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_42
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2560
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3812ea1894c9a9690800000000000000
+      internalID: -7594585982084701821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_43
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2560
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c948f9fc6ab13e40800000000000000
+      internalID: 5634489586030234057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_44
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2560
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e310d9f309741470800000000000000
+      internalID: 8364443465916879846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2400
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cef610b4e90d4b0800000000000000
+      internalID: -5417656306742858665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_46
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2400
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef7c6ee21bc1b920800000000000000
+      internalID: 3004405708602769379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_47
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2400
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2caceee44a47b750800000000000000
+      internalID: 6320602261964500013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_48
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2400
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcbb5211c09385f0800000000000000
+      internalID: -755601153557021441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2240
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b228e3d2d33c39c0800000000000000
+      internalID: -3946222192892042569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_50
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2240
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f110c877b43ef50800000000000000
+      internalID: 6909449230138548085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_51
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2240
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb4be3f748260550800000000000000
+      internalID: 6126628632584211396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_52
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2240
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255413fca72982220800000000000000
+      internalID: 2461378252517754194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2080
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0fd3ba7d4a85f60800000000000000
+      internalID: 8023343982358425845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_54
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2080
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6623f1d6403867fe0800000000000000
+      internalID: -1191620996359048602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_55
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 2080
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aa6b0483a21ae60800000000000000
+      internalID: 7971699236514736673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_56
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 2080
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b40d2dd904995acf0800000000000000
+      internalID: -241618502189658037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1920
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318adc705d4eb74e0800000000000000
+      internalID: -1982739607316486125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_58
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1920
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e207b42146f3ee10800000000000000
+      internalID: 2225893400500437736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_59
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1920
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58c6aecc878703940800000000000000
+      internalID: 5273847623880174725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_60
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1920
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc5d7e47b23e2de0800000000000000
+      internalID: -1356090674914698034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_61
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1920
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206d9a60f14c6b4a0800000000000000
+      internalID: -6577854568193206782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_62
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1760
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd51e11737d748250800000000000000
+      internalID: 5946015342808405468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_63
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1760
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52c146fd5fa39f3e0800000000000000
+      internalID: -2019518130209678299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_64
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1760
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97184ebcc0544e10800000000000000
+      internalID: 2180956959850108829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_65
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1760
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e026e925be81f8b40800000000000000
+      internalID: 5444597873496711694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_66
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1760
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9d4174463c63410800000000000000
+      internalID: 1456566364957628903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a47ab8983a8ef9e50800000000000000
+      internalID: 6818424149947164490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_68
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1600
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 007253bc7af556240800000000000000
+      internalID: 4784335353424455424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_69
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1600
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3929de1eb8e4daeb0800000000000000
+      internalID: -4707019672834436461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_70
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1600
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8096e0016e98d13a0800000000000000
+      internalID: -6693041849997825784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_71
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1440
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a405cf4787af4ecb0800000000000000
+      internalID: -4835464704623357878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_72
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1440
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f5b3eb29afcdc9f0800000000000000
+      internalID: -446472462547044872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_73
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1440
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0369f34e710066550800000000000000
+      internalID: 6153606043461981744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_74
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1440
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01ce4570d74a3120800000000000000
+      internalID: 2394305112547705100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_75
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42757eb30f1022a0800000000000000
+      internalID: -6764372539369754034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_76
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0828adc08931a680800000000000000
+      internalID: -8745645776007845873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_77
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2c6a72a861588020800000000000000
+      internalID: 2344213115890723887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_78
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e8f056e7e34ef8a0800000000000000
+      internalID: -6269498967972579095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_79
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a45f5c869a48bf10800000000000000
+      internalID: 2285658821351134370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_80
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5224ceff05556d0d0800000000000000
+      internalID: -3398435062425042395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_81
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41baeb8939d368a0800000000000000
+      internalID: -6312963411459526321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_82
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9aa8820a48fe6d0800000000000000
+      internalID: -2959000606749316689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_83
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71c5cbfd068d8bb0800000000000000
+      internalID: -4932138622284086918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_84
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1280
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0054ba335e172030800000000000000
+      internalID: 3469775380728270863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_85
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65aaac1080642d780800000000000000
+      internalID: -8659782133276300714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_86
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42aee8c6da8272530800000000000000
+      internalID: 3830074733417654820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_87
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822c8f880a8984af0800000000000000
+      internalID: -411911550644207064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_88
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98d87f05fcb507f0800000000000000
+      internalID: -646903210745210726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_89
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22deeba8e0ae189b0800000000000000
+      internalID: -5079521556518998750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_90
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c233ec41eee4e20800000000000000
+      internalID: 3336866147054333069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_91
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbcf469c416843f60800000000000000
+      internalID: 8013177060835261631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_92
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90d3f92fd0e30f990800000000000000
+      internalID: -7354309961870000887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_93
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce96ffae771f25090800000000000000
+      internalID: -8047104086811645460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_94
+      rect:
+        serializedVersion: 2
+        x: 2304
+        y: 1120
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e3d8a1e39478680800000000000000
+      internalID: -8752946819689005557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 960
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7411835ea7fc729e0800000000000000
+      internalID: -1646119012042010297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_96
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 960
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236d7d42d6a26e780800000000000000
+      internalID: -8654182985687902670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_97
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 960
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f7e8ee27aa73230800000000000000
+      internalID: 3618548236220792590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_98
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 960
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31993b789250ef680800000000000000
+      internalID: -8719526152614209261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_99
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 960
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9301e9c29910e020800000000000000
+      internalID: 2368921522239767454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_100
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9c4026fff03c4a40800000000000000
+      internalID: 5353707932940782746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_101
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 800
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42abd262aea144f40800000000000000
+      internalID: 5711719820377831972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_102
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 800
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a488e1378e12e8e20800000000000000
+      internalID: 3354656054685108298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_103
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 800
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b1b2c0989d157a0800000000000000
+      internalID: -6390087213624124662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_104
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 800
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0511091bd0ddac870800000000000000
+      internalID: 8704012280730227024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_105
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d14cf6739669710800000000000000
+      internalID: 1699661596198182216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_106
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 640
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5770edefc994900800000000000000
+      internalID: 669238638101886446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_107
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 640
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b95546f406c2f40800000000000000
+      internalID: 5705040722073590591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_108
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 640
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f41af726aac2867e0800000000000000
+      internalID: -1772117343061696177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_109
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 640
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf20b3937587c6160800000000000000
+      internalID: 7020118235181417211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_110
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfdf85e408aaee740800000000000000
+      internalID: 5183267689197010429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_111
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2c6addd57425e70800000000000000
+      internalID: 9102416265345417915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_112
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67dcc354051a52900800000000000000
+      internalID: 659110286610713974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_113
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709a54c56ccf00740800000000000000
+      internalID: 5116367105574676743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_114
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016b35e4e8f1a7d70800000000000000
+      internalID: 9041573897959618064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_115
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 480
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f9db925ad9e10a10800000000000000
+      internalID: 1874036043860924912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec493f363baec1250800000000000000
+      internalID: 5916862066654942414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_117
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d7ddbad7cf54bd0800000000000000
+      internalID: -2646431589325767272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_118
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa977480cedae45a0800000000000000
+      internalID: -6535094780005221969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_119
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a95ccf476eaf9980800000000000000
+      internalID: -8529907410472773213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_120
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c49855f8d020fb0800000000000000
+      internalID: -4683165753245348749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_121
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 320
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0ac761e55ef104d0800000000000000
+      internalID: -3169973017884767731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_122
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 160
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895553e3d1c377e90800000000000000
+      internalID: -7028082597192968808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_123
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 160
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfef905ef663da50800000000000000
+      internalID: 6544687925959847901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_124
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 160
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46d9bb76cc7afad00800000000000000
+      internalID: 986191339772943716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_125
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 160
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1adeb32ed3268090800000000000000
+      internalID: -8032693448379278821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_126
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c26228a40076020800000000000000
+      internalID: 2334835251826011179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_127
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d27845dd1d359a350800000000000000
+      internalID: 6028441737038694189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_128
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2881e6d4653b2310800000000000000
+      internalID: 1381256417937295404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_129
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0837c942063684a50800000000000000
+      internalID: 6505558926318924672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arthur_sheet_130
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 256
+        height: 160
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e3745febaee0bf0800000000000000
+      internalID: -356089214635917732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 777256fed9aab7b42b0321dd64f4aceb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":256.0,"y":160.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      arthur_sheet_0: 1350888424833731170
+      arthur_sheet_1: -7793193114704712341
+      arthur_sheet_10: -5327577644697381890
+      arthur_sheet_100: 5353707932940782746
+      arthur_sheet_101: 5711719820377831972
+      arthur_sheet_102: 3354656054685108298
+      arthur_sheet_103: -6390087213624124662
+      arthur_sheet_104: 8704012280730227024
+      arthur_sheet_105: 1699661596198182216
+      arthur_sheet_106: 669238638101886446
+      arthur_sheet_107: 5705040722073590591
+      arthur_sheet_108: -1772117343061696177
+      arthur_sheet_109: 7020118235181417211
+      arthur_sheet_11: 365157650604160002
+      arthur_sheet_110: 5183267689197010429
+      arthur_sheet_111: 9102416265345417915
+      arthur_sheet_112: 659110286610713974
+      arthur_sheet_113: 5116367105574676743
+      arthur_sheet_114: 9041573897959618064
+      arthur_sheet_115: 1874036043860924912
+      arthur_sheet_116: 5916862066654942414
+      arthur_sheet_117: -2646431589325767272
+      arthur_sheet_118: -6535094780005221969
+      arthur_sheet_119: -8529907410472773213
+      arthur_sheet_12: 603762465631502687
+      arthur_sheet_120: -4683165753245348749
+      arthur_sheet_121: -3169973017884767731
+      arthur_sheet_122: -7028082597192968808
+      arthur_sheet_123: 6544687925959847901
+      arthur_sheet_124: 986191339772943716
+      arthur_sheet_125: -8032693448379278821
+      arthur_sheet_126: 2334835251826011179
+      arthur_sheet_127: 6028441737038694189
+      arthur_sheet_128: 1381256417937295404
+      arthur_sheet_129: 6505558926318924672
+      arthur_sheet_13: 7553611914791216386
+      arthur_sheet_130: -356089214635917732
+      arthur_sheet_14: 9097342216297733587
+      arthur_sheet_15: 3952156941709121536
+      arthur_sheet_16: 1050176953309679486
+      arthur_sheet_17: -1538978825067959069
+      arthur_sheet_18: -3555340898482192254
+      arthur_sheet_19: -6969924841524793949
+      arthur_sheet_2: -3323759386556262469
+      arthur_sheet_20: 5013547305655399807
+      arthur_sheet_21: 8133945659454276335
+      arthur_sheet_22: 1856863818488725501
+      arthur_sheet_23: 3664091757486065254
+      arthur_sheet_24: -7467674614898774897
+      arthur_sheet_25: -345509933883416991
+      arthur_sheet_26: 6187254688941244061
+      arthur_sheet_27: 617923858192252142
+      arthur_sheet_28: -7836004876852993730
+      arthur_sheet_29: -485433772575763273
+      arthur_sheet_3: -218928466907190826
+      arthur_sheet_30: -7365359136577007171
+      arthur_sheet_31: -939724944316327144
+      arthur_sheet_32: -2498867536637199621
+      arthur_sheet_33: 4255457654527729932
+      arthur_sheet_34: -777941652538704825
+      arthur_sheet_35: -1470259628432655550
+      arthur_sheet_36: -7486560021609753300
+      arthur_sheet_37: -8435897004231124703
+      arthur_sheet_38: 8457696813738611609
+      arthur_sheet_39: 1627442332276286601
+      arthur_sheet_4: -1820271347439051448
+      arthur_sheet_40: -6152718623603824769
+      arthur_sheet_41: 8227389968982128323
+      arthur_sheet_42: -7594585982084701821
+      arthur_sheet_43: 5634489586030234057
+      arthur_sheet_44: 8364443465916879846
+      arthur_sheet_45: -5417656306742858665
+      arthur_sheet_46: 3004405708602769379
+      arthur_sheet_47: 6320602261964500013
+      arthur_sheet_48: -755601153557021441
+      arthur_sheet_49: -3946222192892042569
+      arthur_sheet_5: 4087412430711528682
+      arthur_sheet_50: 6909449230138548085
+      arthur_sheet_51: 6126628632584211396
+      arthur_sheet_52: 2461378252517754194
+      arthur_sheet_53: 8023343982358425845
+      arthur_sheet_54: -1191620996359048602
+      arthur_sheet_55: 7971699236514736673
+      arthur_sheet_56: -241618502189658037
+      arthur_sheet_57: -1982739607316486125
+      arthur_sheet_58: 2225893400500437736
+      arthur_sheet_59: 5273847623880174725
+      arthur_sheet_6: -4840439310223867480
+      arthur_sheet_60: -1356090674914698034
+      arthur_sheet_61: -6577854568193206782
+      arthur_sheet_62: 5946015342808405468
+      arthur_sheet_63: -2019518130209678299
+      arthur_sheet_64: 2180956959850108829
+      arthur_sheet_65: 5444597873496711694
+      arthur_sheet_66: 1456566364957628903
+      arthur_sheet_67: 6818424149947164490
+      arthur_sheet_68: 4784335353424455424
+      arthur_sheet_69: -4707019672834436461
+      arthur_sheet_7: 5622465966224018500
+      arthur_sheet_70: -6693041849997825784
+      arthur_sheet_71: -4835464704623357878
+      arthur_sheet_72: -446472462547044872
+      arthur_sheet_73: 6153606043461981744
+      arthur_sheet_74: 2394305112547705100
+      arthur_sheet_75: -6764372539369754034
+      arthur_sheet_76: -8745645776007845873
+      arthur_sheet_77: 2344213115890723887
+      arthur_sheet_78: -6269498967972579095
+      arthur_sheet_79: 2285658821351134370
+      arthur_sheet_8: -635924383913533309
+      arthur_sheet_80: -3398435062425042395
+      arthur_sheet_81: -6312963411459526321
+      arthur_sheet_82: -2959000606749316689
+      arthur_sheet_83: -4932138622284086918
+      arthur_sheet_84: 3469775380728270863
+      arthur_sheet_85: -8659782133276300714
+      arthur_sheet_86: 3830074733417654820
+      arthur_sheet_87: -411911550644207064
+      arthur_sheet_88: -646903210745210726
+      arthur_sheet_89: -5079521556518998750
+      arthur_sheet_9: -3690584367766367280
+      arthur_sheet_90: 3336866147054333069
+      arthur_sheet_91: 8013177060835261631
+      arthur_sheet_92: -7354309961870000887
+      arthur_sheet_93: -8047104086811645460
+      arthur_sheet_94: -8752946819689005557
+      arthur_sheet_95: -1646119012042010297
+      arthur_sheet_96: -8654182985687902670
+      arthur_sheet_97: 3618548236220792590
+      arthur_sheet_98: -8719526152614209261
+      arthur_sheet_99: 2368921522239767454
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

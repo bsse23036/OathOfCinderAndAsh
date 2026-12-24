@@ -59,11 +59,9 @@ public class PlayerController : MonoBehaviour
             jumpQueued = true;
             lastGroundedTime = lastPressedTime = -1f;
         }
-        if (moveInput != 0)
-        {
-            animator.SetBool("isRunning",true);
-        }
-        else animator.SetBool("isRunning",false);
+        animator.SetBool("isRunning", moveInput != 0);
+        animator.SetBool("isJumping", !isGrounded);
+	animator.SetFloat("yVelocity", rb.linearVelocity.y);
         FlipSpriteRenderer(moveInput);
     }
 

@@ -17,7 +17,10 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float fallMultiplier = 2.2f;   // gravity multiplier when falling or after release
     [SerializeField] float coyoteTime = 0.1f;
     [SerializeField] float jumpBuffer = 0.12f;
-
+    
+    [Header("Animation")]
+    [SerializeField] private Animator animator;
+    [SerializeField] private SpriteRenderer spriteRenderer;
     Rigidbody2D rb;
     float moveInput;
     bool isGrounded;
@@ -56,6 +59,10 @@ public class PlayerController : MonoBehaviour
             jumpQueued = true;
             lastGroundedTime = lastPressedTime = -1f;
         }
+        animator.SetBool("isRunning", moveInput != 0);
+        animator.SetBool("isJumping", !isGrounded);
+	animator.SetFloat("yVelocity", rb.linearVelocity.y);
+        FlipSpriteRenderer(moveInput);
     }
 
     void FixedUpdate()
@@ -141,5 +148,14 @@ public class PlayerController : MonoBehaviour
     void OnCollisionExit2D(Collision2D collision)
     {
         isGrounded = false;
+    }
+
+
+    void FlipSpriteRenderer(float x)
+    {
+        if (x > 0)
+            spriteRenderer.flipX = false;
+        else if (x < 0)
+            spriteRenderer.flipX = true;
     }
 }

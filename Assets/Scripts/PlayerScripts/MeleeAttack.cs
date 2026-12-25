@@ -1,11 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public interface IDamageable
-{
-    void TakeDamage(int amount);
-}
-
 public class MeleeAttack : MonoBehaviour
 {
     [Header("Hitbox")]
@@ -27,7 +22,7 @@ public class MeleeAttack : MonoBehaviour
     float activeTimer;
     int facing = 1;
     Vector3 attackOffset;
-    readonly HashSet<IDamageable> hitThisSwing = new HashSet<IDamageable>();
+    readonly HashSet<Health> hitThisSwing = new HashSet<Health>();
 
     void Awake()
     {
@@ -70,11 +65,11 @@ public class MeleeAttack : MonoBehaviour
 
         foreach (Collider2D hit in hits)
         {
-            IDamageable target = hit.GetComponentInParent<IDamageable>();
+            Health target = hit.GetComponentInParent<Health>();
 
             // Each target is hit at most once per swing
             if (target != null && hitThisSwing.Add(target))
-                target.TakeDamage(damage);
+                target.ChangeHealth(-damage);   // negative = damage
         }
     }
 

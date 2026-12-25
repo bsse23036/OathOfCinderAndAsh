@@ -19,18 +19,20 @@ public class PlayerController : MonoBehaviour
     [SerializeField] float jumpBuffer = 0.12f;
     
     [Header("Animation")]
-    [SerializeField] private Animator animator;
+    [SerializeField] public Animator animator;
     [SerializeField] private SpriteRenderer spriteRenderer;
     Rigidbody2D rb;
-    float moveInput;
-    bool isGrounded;
-    bool jumpQueued;
-    bool jumpHeld;
-    bool jumpReleased;   // true on the frame Space goes up
-    bool isJumping;
-    bool jumpCut;        // true after releasing Space mid-rise, until the peak
-    float holdTimer;
-    float lastGroundedTime = -1f, lastPressedTime = -1f;
+
+    [Header("Inputs")]
+    public float moveInput;
+    public bool isGrounded;
+    public bool jumpQueued;
+    public bool jumpHeld;
+    public bool jumpReleased;   // true on the frame Space goes up
+    public bool isJumping;
+    public bool jumpCut;        // true after releasing Space mid-rise, until the peak
+    public float holdTimer;
+    public float lastGroundedTime = -1f, lastPressedTime = -1f;
 
     void Awake()
     {
@@ -149,7 +151,6 @@ public class PlayerController : MonoBehaviour
     {
         isGrounded = false;
     }
-
 
     void FlipSpriteRenderer(float x)
     {

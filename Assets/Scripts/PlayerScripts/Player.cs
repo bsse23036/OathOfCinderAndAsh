@@ -1,7 +1,7 @@
-
 using UnityEngine;
 
 [RequireComponent(typeof(Rigidbody2D))]
+[RequireComponent(typeof(MeleeAttack))]
 public class Player : MonoBehaviour
 {
     [Header("Movement")]
@@ -18,8 +18,14 @@ public class Player : MonoBehaviour
 
     [Header("Components")]
     Rigidbody2D rb;
+    MeleeAttack meleeAttack;                        // found automatically on this GameObject
     public Animator animator;
     [SerializeField] private SpriteRenderer spriteRenderer;
+
+    [Header("Attack")]
+    [SerializeField] KeyCode attackKey = KeyCode.J;
+    [SerializeField] MeleeAttack opticBlast;        // drag the OpticBlast child here
+    [SerializeField] KeyCode blastKey = KeyCode.K;
 
     public bool IsGrounded { get; private set; }
     public float VerticalVelocity => rb.linearVelocity.y;
@@ -56,6 +62,7 @@ public class Player : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         rb.freezeRotation = true;
+        meleeAttack = GetComponent<MeleeAttack>();
 
         IdleState = new PlayerIdleState(this);
         WalkState = new PlayerWalkState(this);
@@ -69,6 +76,9 @@ public class Player : MonoBehaviour
     {
         MoveInput = Input.GetAxisRaw("Horizontal");
         JumpHeld = Input.GetKey(KeyCode.Space);
+
+        // Before the attacks, so they always use the current direction
+        UpdateFacing(MoveInput);
 
         if (Input.GetKeyUp(KeyCode.Space))
             JumpReleased = true;
@@ -90,11 +100,12 @@ public class Player : MonoBehaviour
             lastPressedTime = -1f;
         }
 
+        HandleAttackInput();
+
         currentState?.Update();
 
         // After the state update, so a jump started this frame is already included
         animator.SetFloat("yVelocity", rb.linearVelocity.y);
-        FlipSpriteRenderer(MoveInput);
     }
 
     private void FixedUpdate()
@@ -106,6 +117,21 @@ public class Player : MonoBehaviour
         // Fast fall
         if (rb.linearVelocity.y < 0f)
             AddGravity(fallMultiplier - 1f);
+    }
+
+    // ---------------- ATTACKS ----------------
+
+    private void HandleAttackInput()
+    {
+        // One attack at a time
+        if (meleeAttack.IsAttacking || opticBlast.IsAttacking)
+            return;
+
+        // Only animate if the attack really started (not on cooldown)
+        if (Input.GetKeyDown(attackKey) && meleeAttack.TryAttack())
+            animator.SetTrigger("attack");
+        else if (Input.GetKeyDown(blastKey) && opticBlast.TryAttack())
+            animator.SetTrigger("opticBlast");
     }
 
     // ---------------- INPUT HELPERS ----------------
@@ -189,13 +215,17 @@ public class Player : MonoBehaviour
         currentState.Enter();
     }
 
-    // ---------------- SPRITE ----------------
+    // ---------------- FACING ----------------
 
-    private void FlipSpriteRenderer(float x)
+    // Flips the sprite and both hitboxes together; keeps the last direction when x is 0
+    private void UpdateFacing(float x)
     {
-        if (x > 0)
-            spriteRenderer.flipX = false;
-        else if (x < 0)
-            spriteRenderer.flipX = true;
+        if (x == 0f) return;
+
+        int facing = x < 0f ? -1 : 1;
+
+        spriteRenderer.flipX = facing < 0;
+        meleeAttack.SetFacing(facing);
+        opticBlast.SetFacing(facing);
     }
 }

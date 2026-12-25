@@ -470,6 +470,61 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1962013196}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &784014396
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 784014397}
+  - component: {fileID: 784014398}
+  m_Layer: 0
+  m_Name: OpticBlast
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &784014397
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 784014396}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.95, y: 2.52, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1962013196}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &784014398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 784014396}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6354f766055d5f949a64e0ad894d34de, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::MeleeAttack
+  attackPoint: {fileID: 784014397}
+  attackSize: {x: 4.1, y: 1.3}
+  enemyLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  startupTime: 0
+  activeTime: 0.15
+  cooldown: 0.4
+  damage: 3
+  debugBox: {fileID: 0}
+  showGizmoInScene: 1
 --- !u!1001 &973165007
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -971,11 +1026,12 @@ Transform:
   m_GameObject: {fileID: 1962013194}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.206, y: -2.79, z: 0}
+  m_LocalPosition: {x: -3.206, y: -2.86, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 773427091}
+  - {fileID: 784014397}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!50 &1962013198
@@ -1081,6 +1137,9 @@ MonoBehaviour:
   deceleration: 70
   animator: {fileID: 1962013199}
   spriteRenderer: {fileID: 1962013195}
+  attackKey: 106
+  opticBlast: {fileID: 784014398}
+  blastKey: 107
   jumpSpeed: 8
   heldGravityScale: 0.5
   maxHoldTime: 0.2
@@ -1106,10 +1165,10 @@ MonoBehaviour:
   enemyLayers:
     serializedVersion: 2
     m_Bits: 256
-  activeTime: 0.15
-  damage: 1
+  startupTime: 0
+  activeTime: 0.3
   cooldown: 0.4
-  attackKey: 106
+  damage: 1
   debugBox: {fileID: 0}
   showGizmoInScene: 1
 --- !u!1660057539 &9223372036854775807

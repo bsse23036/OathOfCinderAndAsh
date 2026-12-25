@@ -165,11 +165,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 79
-        width: 17
-        height: 17
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,12 +186,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_1
       rect:
         serializedVersion: 2
-        x: 0
-        y: 47
-        width: 17
-        height: 33
+        x: 16
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -208,12 +208,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_2
       rect:
         serializedVersion: 2
-        x: 18
-        y: 15
-        width: 13
-        height: 81
+        x: 32
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -230,12 +230,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_3
       rect:
         serializedVersion: 2
-        x: 32
-        y: 65
-        width: 17
-        height: 31
+        x: 48
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -252,12 +252,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_4
       rect:
         serializedVersion: 2
-        x: 47
-        y: 63
-        width: 18
-        height: 33
+        x: 64
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -274,12 +274,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_5
       rect:
         serializedVersion: 2
-        x: 64
-        y: 63
+        x: 80
+        y: 80
         width: 16
-        height: 33
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -296,12 +296,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_6
       rect:
         serializedVersion: 2
-        x: 79
-        y: 0
-        width: 49
-        height: 96
+        x: 96
+        y: 80
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -318,12 +318,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_7
       rect:
         serializedVersion: 2
-        x: 0
-        y: 31
+        x: 112
+        y: 80
         width: 16
-        height: 18
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -340,12 +340,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_8
       rect:
         serializedVersion: 2
-        x: 31
-        y: 0
-        width: 34
-        height: 49
+        x: 0
+        y: 64
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -362,12 +362,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_9
       rect:
         serializedVersion: 2
-        x: 32
-        y: 47
+        x: 16
+        y: 64
         width: 16
-        height: 18
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -384,12 +384,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_10
       rect:
         serializedVersion: 2
-        x: 48
-        y: 47
+        x: 32
+        y: 64
         width: 16
-        height: 18
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -406,12 +406,12 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_11
       rect:
         serializedVersion: 2
-        x: 64
-        y: 47
+        x: 48
+        y: 64
         width: 16
-        height: 17
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -429,18 +429,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 64
-        y: 32
+        y: 64
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c5c88535702b07830800000000000000
+      spriteID: 75321fadf5a0ad7489843b3c553e09cf
       internalID: 4066946208048385116
       vertices: []
       indices: 
@@ -450,19 +450,19 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_13
       rect:
         serializedVersion: 2
-        x: 2
-        y: 0
-        width: 12
-        height: 33
+        x: 80
+        y: 64
+        width: 16
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 048c3e0a17403eb30800000000000000
+      spriteID: 539977bb4bc034d409a15811b27878f3
       internalID: 4315297754028165184
       vertices: []
       indices: 
@@ -472,19 +472,19 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_14
       rect:
         serializedVersion: 2
-        x: 20
-        y: 0
-        width: 8
+        x: 96
+        y: 64
+        width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 661aa5be4be2aa740800000000000000
+      spriteID: 20acc91ec27c13c4d99f1ceacf1e6a62
       internalID: 5163991277311271270
       vertices: []
       indices: 
@@ -494,19 +494,19 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_15
       rect:
         serializedVersion: 2
-        x: 64
-        y: 15
+        x: 112
+        y: 64
         width: 16
-        height: 18
+        height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 706495a3160254aa0800000000000000
+      spriteID: e01e75a430aeecd48ba1a1a381230e09
       internalID: -6177495711905921529
       vertices: []
       indices: 
@@ -516,20 +516,702 @@ TextureImporter:
       name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_16
       rect:
         serializedVersion: 2
+        x: 0
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 261b103ccce71fb419a91c553157541f
+      internalID: 2181062160358859414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_17
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6feb200347aa584cb3155a1ea8665ac
+      internalID: 138071726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_18
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 359464c0d0f0cd444aae1d4b8f593861
+      internalID: 203683366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd166fcd764fbf343a7541e83ebcb325
+      internalID: 85296312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_20
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0326b9f8c71f56345bab31311ec62b05
+      internalID: -1322612620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_21
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68a85c78e2d56d44b84740b2a9abfe5d
+      internalID: 1810016757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_22
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 48
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d82ceea86a88274ab5a635bc50aa084
+      internalID: 1917460200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_23
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 50
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 3}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ff3daeaffad0364e815d586129491af
+      internalID: -1171624046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911dfddbfa34dc64f93d94ab72aa6710
+      internalID: -1162888834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_25
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: deda6b6745d34764c928998a5275332d
+      internalID: -255025852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_26
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5bcac2f0468eec49821cb7c7c69eec4
+      internalID: -189256832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_27
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ae1441d196874d4cba134d70255a8e4
+      internalID: -247685929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_28
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2db70fddc094e4696596220dfed4af
+      internalID: 189622122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_29
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd845f121a41e2643a19645ccb056f64
+      internalID: -274471618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_30
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 32
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50f6dc65e9ad4a845a34108297782b4b
+      internalID: -1480230393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_31
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 33
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4598a13f88dfc434c8eb61e0f977b919
+      internalID: 1301165327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dc39996aa5295a419c80383c95bfc94
+      internalID: -2122209206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_33
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ffb53040bd55584995890378d660395
+      internalID: 1446377000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57ec332bf3b585a4cae1332d4de539c0
+      internalID: 1388123974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea89a24b53201ec40bf70a31c7bc3d41
+      internalID: -1674181449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d1b30062f33ca54a856a6fbcd4a9170
+      internalID: 1082737332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_37
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f42c1332d8fa3a24c9484eecb0a5cdc9
+      internalID: -1810592983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_38
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03c8299c3c13e5140b7dedf55e509a0f
+      internalID: -318135650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 16
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce083232cf01cd348b045c84bc72054b
+      internalID: -1285372525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 967ac0fe8435ced4dbeb286b73366d9f
+      internalID: 1812593091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_41
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa4bb5851600abf45987152255ecd0c8
+      internalID: 1134565782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_42
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6c950af309eeb045a5e3288d5067c4e
+      internalID: -1731070308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_43
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cccab128d2ada9d45ac17b938ccd6acc
+      internalID: -1840873360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_44
+      rect:
+        serializedVersion: 2
         x: 64
         y: 0
         width: 16
         height: 16
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6926c35aa70b44e10800000000000000
-      internalID: 2181062160358859414
+      spriteID: 9260335c55da37f49b6abb65349b6dbc
+      internalID: 1258317798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_45
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f09a5fd373f40b64f83a0af2b6ba281a
+      internalID: 50086276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_46
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c78d15d68726d144698fc55818715062
+      internalID: -2036135925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 0
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbe3421c5bfb4e9408fa4d115fdefe2d
+      internalID: -1322407249
       vertices: []
       indices: 
       edges: []
@@ -538,7 +1220,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: b35172c9ac500d94aaaab9a47312b4d3
     internalID: 0
     vertices: []
     indices: 
@@ -546,7 +1228,9 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_0: -3615654210038223989
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_1: -2334971789791036044
@@ -557,9 +1241,40 @@ TextureImporter:
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_14: 5163991277311271270
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_15: -6177495711905921529
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_16: 2181062160358859414
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_17: 138071726
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_18: 203683366
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_19: 85296312
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_2: 8673928397038132307
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_20: -1322612620
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_21: 1810016757
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_22: 1917460200
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_23: -1171624046
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_24: -1162888834
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_25: -255025852
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_26: -189256832
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_27: -247685929
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_28: 189622122
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_29: -274471618
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_3: 4825194384162645043
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_30: -1480230393
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_31: 1301165327
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_32: -2122209206
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_33: 1446377000
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_34: 1388123974
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_35: -1674181449
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_36: 1082737332
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_37: -1810592983
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_38: -318135650
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_39: -1285372525
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_4: -1704785665575119787
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_40: 1812593091
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_41: 1134565782
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_42: -1731070308
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_43: -1840873360
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_44: 1258317798
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_45: 50086276
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_46: -2036135925
+      IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_47: -1322407249
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_5: 5172208458819245826
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_6: 4267438770183498626
       IndustrialTileset_Assets_free_v1.3_transparent_collectables_1_7: 4866370259693265799

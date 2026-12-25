@@ -1,0 +1,1 @@
+Unity import: PPU 32 (640x360 = 20 x 11.25 m) | Sorting order Far -30, Mid -20, Near -15 | Point (no filter), Compression None, sRGB on, Wrap Mode Repeat, Mesh Type Full Rect, Max Size 1024.

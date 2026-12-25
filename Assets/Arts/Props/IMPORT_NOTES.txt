@@ -1,0 +1,13 @@
+Prop_CoolantPad_Active.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_CoolantPad_Idle.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_ExitDoor_Closed.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_ExitDoor_Open.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_HazardVent_Active.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_HazardVent_Dormant.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_Reflector45_Left.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_Reflector45_Right.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_RubyQuartzLens.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Center, Sprite Single
+Prop_ThermalNode_Cracked.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_ThermalNode_Idle.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Prop_ThermalNode_Shattered.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order 1, Pivot Bottom, Sprite Single
+Props_Industrial_Decor.png: PPU 32, Point (no filter), Compression None, sRGB on, Sorting Order -5, Sprite Multiple, Grid By Cell Size 32x64 (crate, locker, beacon, gauge, junction box, pipe+valve)

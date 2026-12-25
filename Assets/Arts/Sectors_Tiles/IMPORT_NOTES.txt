@@ -1,0 +1,13 @@
+Sector1_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+Sector2_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+Sector3_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+Sector4_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+Sector5_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+TheVault_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Sprite Mode Multiple, PPU 32, slice Grid By Cell Size 32x32, Point (no filter), Compression None, sRGB on; paint on Tilemap_Ground (Order 0, Composite Collider 2D); catwalks on a separate one-way Platform Effector 2D tilemap.
+
+Tile layout, same on every sheet (column, row; 0,0 = top-left):
+Row 0: floor left, floor middle, floor right, inner corner TL, inner corner TR, ramp rising right, ramp rising left, accent block
+Row 1: wall (exposed left face), fill, wall (exposed right face), inner corner BL, inner corner BR, ceiling slope (rising left edge), ceiling slope (mirrored), panel fill
+Row 2: ceiling corner left, ceiling girder, ceiling corner right, cable hanger, hazard lip left, hazard lip right, horizontal pipe, vertical pipe
+Row 3: catwalk left, catwalk middle, catwalk right, pipe elbow, (4 empty)
+Colliders: set cable hanger to Collider Type None. Ramps: check the Sprite Physics Shape is a triangle. Catwalks: trim the physics shape to the top 6 px.

@@ -1,0 +1,2444 @@
+fileFormatVersion: 2
+guid: 9be7fc75604e60443beb6911b9ecddbb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7884335976137280143
+    second: ThermalNode_32_0
+  - first:
+      213: -1288493373165352753
+    second: ThermalNode_32_1
+  - first:
+      213: 3139604437017997137
+    second: ThermalNode_32_2
+  - first:
+      213: 2165596575507213744
+    second: ThermalNode_32_3
+  - first:
+      213: 5121146847284967518
+    second: ThermalNode_32_4
+  - first:
+      213: 6154452740889580418
+    second: ThermalNode_32_5
+  - first:
+      213: -54587792342573982
+    second: ThermalNode_32_6
+  - first:
+      213: -395771109569902215
+    second: ThermalNode_32_7
+  - first:
+      213: -6107601886809321819
+    second: ThermalNode_32_8
+  - first:
+      213: 779381687319797944
+    second: ThermalNode_32_9
+  - first:
+      213: -4778746634340384008
+    second: ThermalNode_32_10
+  - first:
+      213: -1814765954260769229
+    second: ThermalNode_32_11
+  - first:
+      213: -2868891554833204738
+    second: ThermalNode_32_12
+  - first:
+      213: 6753416570120634382
+    second: ThermalNode_32_13
+  - first:
+      213: -4094463870398222472
+    second: ThermalNode_32_14
+  - first:
+      213: 7473756323970471577
+    second: ThermalNode_32_15
+  - first:
+      213: 3857834310958794340
+    second: ThermalNode_32_16
+  - first:
+      213: -5463664010004059163
+    second: ThermalNode_32_17
+  - first:
+      213: 9186782700733156179
+    second: ThermalNode_32_18
+  - first:
+      213: -7751985335521501283
+    second: ThermalNode_32_19
+  - first:
+      213: -8810920887420053968
+    second: ThermalNode_32_20
+  - first:
+      213: -152701353294893349
+    second: ThermalNode_32_21
+  - first:
+      213: -3847839628613835634
+    second: ThermalNode_32_22
+  - first:
+      213: -1024108590768459593
+    second: ThermalNode_32_23
+  - first:
+      213: 533070396461219416
+    second: ThermalNode_32_24
+  - first:
+      213: -3001675973339003908
+    second: ThermalNode_32_25
+  - first:
+      213: 3111711609790442708
+    second: ThermalNode_32_26
+  - first:
+      213: -5105582843820117300
+    second: ThermalNode_32_27
+  - first:
+      213: -9090902835024015929
+    second: ThermalNode_32_28
+  - first:
+      213: 7676082449336843273
+    second: ThermalNode_32_29
+  - first:
+      213: 4496560810677053698
+    second: ThermalNode_32_30
+  - first:
+      213: 3035862102671191982
+    second: ThermalNode_32_31
+  - first:
+      213: -7132936090807520596
+    second: ThermalNode_32_32
+  - first:
+      213: -4511615834666029805
+    second: ThermalNode_32_33
+  - first:
+      213: 8174475056364051612
+    second: ThermalNode_32_34
+  - first:
+      213: 1486468651682567350
+    second: ThermalNode_32_35
+  - first:
+      213: -5547970947803483976
+    second: ThermalNode_32_36
+  - first:
+      213: -2249396358354072294
+    second: ThermalNode_32_37
+  - first:
+      213: -3427592334089320614
+    second: ThermalNode_32_38
+  - first:
+      213: 6217445779733374288
+    second: ThermalNode_32_39
+  - first:
+      213: -6227702675828832823
+    second: ThermalNode_32_40
+  - first:
+      213: -554677133744902017
+    second: ThermalNode_32_41
+  - first:
+      213: -6227022192819566341
+    second: ThermalNode_32_42
+  - first:
+      213: -1343008852925161031
+    second: ThermalNode_32_43
+  - first:
+      213: -8069209275920407001
+    second: ThermalNode_32_44
+  - first:
+      213: 864730969823559180
+    second: ThermalNode_32_45
+  - first:
+      213: -4229423179174066219
+    second: ThermalNode_32_46
+  - first:
+      213: -7567958773112682517
+    second: ThermalNode_32_47
+  - first:
+      213: -707591393940029475
+    second: ThermalNode_32_48
+  - first:
+      213: 4137639279743528329
+    second: ThermalNode_32_49
+  - first:
+      213: 1542042890052286182
+    second: ThermalNode_32_50
+  - first:
+      213: -208979212969424599
+    second: ThermalNode_32_51
+  - first:
+      213: -4785438839263185822
+    second: ThermalNode_32_52
+  - first:
+      213: -2898188686504341573
+    second: ThermalNode_32_53
+  - first:
+      213: -3988316550835104933
+    second: ThermalNode_32_54
+  - first:
+      213: -9053302242048283935
+    second: ThermalNode_32_55
+  - first:
+      213: -8099812715972453298
+    second: ThermalNode_32_56
+  - first:
+      213: 8059843425385347007
+    second: ThermalNode_32_57
+  - first:
+      213: -3679188416004523388
+    second: ThermalNode_32_58
+  - first:
+      213: -6563792919963109703
+    second: ThermalNode_32_59
+  - first:
+      213: 6477321474477752674
+    second: ThermalNode_32_60
+  - first:
+      213: 317629759833989939
+    second: ThermalNode_32_61
+  - first:
+      213: 4255259651668101164
+    second: ThermalNode_32_62
+  - first:
+      213: -1502021613034206109
+    second: ThermalNode_32_63
+  - first:
+      213: -7080732982965658707
+    second: ThermalNode_32_64
+  - first:
+      213: -3686628089170270893
+    second: ThermalNode_32_65
+  - first:
+      213: -1998267743360457250
+    second: ThermalNode_32_66
+  - first:
+      213: -1334100480200338885
+    second: ThermalNode_32_67
+  - first:
+      213: -2425089031811476780
+    second: ThermalNode_32_68
+  - first:
+      213: 1929250504966798414
+    second: ThermalNode_32_69
+  - first:
+      213: -6849175254522120996
+    second: ThermalNode_32_70
+  - first:
+      213: 7302029401727044175
+    second: ThermalNode_32_71
+  - first:
+      213: -585352192155181585
+    second: ThermalNode_32_72
+  - first:
+      213: 8836417192730842509
+    second: ThermalNode_32_73
+  - first:
+      213: -4213164528316238804
+    second: ThermalNode_32_74
+  - first:
+      213: -8363718838805349014
+    second: ThermalNode_32_75
+  - first:
+      213: 6833819793934799764
+    second: ThermalNode_32_76
+  - first:
+      213: 5531446940469434988
+    second: ThermalNode_32_77
+  - first:
+      213: -6520182580169011415
+    second: ThermalNode_32_78
+  - first:
+      213: -6086486996493080573
+    second: ThermalNode_32_79
+  - first:
+      213: -6684700945910703588
+    second: ThermalNode_32_80
+  - first:
+      213: -414359958246563664
+    second: ThermalNode_32_81
+  - first:
+      213: -5614578742707635724
+    second: ThermalNode_32_82
+  - first:
+      213: -3078798387762018103
+    second: ThermalNode_32_83
+  - first:
+      213: -2991442576098061086
+    second: ThermalNode_32_84
+  - first:
+      213: -9086948020485235007
+    second: ThermalNode_32_85
+  - first:
+      213: 8639071751696338986
+    second: ThermalNode_32_86
+  - first:
+      213: 7269095384915806210
+    second: ThermalNode_32_87
+  - first:
+      213: 5505273879483896031
+    second: ThermalNode_32_88
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 2048
+  spriteBorder: {x: 340, y: 246, z: 335, w: 254}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ThermalNode_32_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2048
+        height: 2048
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1753184e336359290800000000000000
+      internalID: -7884335976137280143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1731
+        width: 126
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8c8059a1a5e1ee0800000000000000
+      internalID: -1288493373165352753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2027
+        width: 12
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fa2b3e99d129b20800000000000000
+      internalID: 3139604437017997137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_3
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 2029
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bde8e19c9ebd0e10800000000000000
+      internalID: 2165596575507213744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_4
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 2024
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e583803bce7f11740800000000000000
+      internalID: 5121146847284967518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_5
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2036
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28317aff822096550800000000000000
+      internalID: 6154452740889580418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 2037
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c195c21b01e3ff0800000000000000
+      internalID: -54587792342573982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_7
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 1941
+        width: 84
+        height: 107
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97949b1d540f18af0800000000000000
+      internalID: -395771109569902215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_8
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 2023
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae893381707d3ba0800000000000000
+      internalID: -6107601886809321819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_9
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2013
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b02429e38be0da00800000000000000
+      internalID: 779381687319797944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_10
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 2019
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f24c84414b7eadb0800000000000000
+      internalID: -4778746634340384008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_11
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2015
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33660d9caf7a0d6e0800000000000000
+      internalID: -1814765954260769229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_12
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 1987
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef97c07b456af28d0800000000000000
+      internalID: -2868891554833204738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_13
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 2017
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e000742e694f8bd50800000000000000
+      internalID: 6753416570120634382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_14
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 2016
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f2e33adca8d27c0800000000000000
+      internalID: -4094463870398222472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_15
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 2023
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 996d61c67cd18b760800000000000000
+      internalID: 7473756323970471577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_16
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 2008
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466430bbdd7c98530800000000000000
+      internalID: 3857834310958794340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_17
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 1997
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb2f97d78a2d24b0800000000000000
+      internalID: -5463664010004059163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_18
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 2011
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b47e151320e7f70800000000000000
+      internalID: 9186782700733156179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_19
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1999
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f143cb86a6b6490800000000000000
+      internalID: -7751985335521501283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_20
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 2005
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0361249922259b580800000000000000
+      internalID: -8810920887420053968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_21
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 2015
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdee220adee71edf0800000000000000
+      internalID: -152701353294893349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_22
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 2011
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e842dc79e3ab99ac0800000000000000
+      internalID: -3847839628613835634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_23
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 2010
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0f1d3a9a2a9c1f0800000000000000
+      internalID: -1024108590768459593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_24
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 2000
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ef85583b8d56700800000000000000
+      internalID: 533070396461219416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_25
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 1996
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3cd461b97e756d0800000000000000
+      internalID: -3001675973339003908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_26
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 1998
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dca409f8350f2b20800000000000000
+      internalID: 3111711609790442708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_27
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 2001
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2f5ce34735529b0800000000000000
+      internalID: -5105582843820117300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_28
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1985
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cd4dc68900a6d180800000000000000
+      internalID: -9090902835024015929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_29
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1993
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c355b615ce68a60800000000000000
+      internalID: 7676082449336843273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_30
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1988
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2092957cb3ef66e30800000000000000
+      internalID: 4496560810677053698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_31
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1985
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaf69c86f7c812a20800000000000000
+      internalID: 3035862102671191982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_32
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1989
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2bad5da68b20d90800000000000000
+      internalID: -7132936090807520596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_33
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1981
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31d24bb4d458361c0800000000000000
+      internalID: -4511615834666029805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_34
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1969
+        width: 22
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9cded7e0c1917170800000000000000
+      internalID: 8174475056364051612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_35
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1981
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b41b41fc5ff0a410800000000000000
+      internalID: 1486468651682567350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_36
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1953
+        width: 23
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b07cff31d5a103b0800000000000000
+      internalID: -5547970947803483976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_37
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1990
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d8f3d0ee988c0e0800000000000000
+      internalID: -2249396358354072294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_38
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1958
+        width: 6
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5701cbaeeebe60d0800000000000000
+      internalID: -3427592334089320614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_39
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1910
+        width: 22
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0556247cefdc84650800000000000000
+      internalID: 6217445779733374288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_40
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 1973
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c509708961c299a0800000000000000
+      internalID: -6227702675828832823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_41
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 1961
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f707a1ee5146d48f0800000000000000
+      internalID: -554677133744902017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_42
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 1959
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf8048cce4c2599a0800000000000000
+      internalID: -6227022192819566341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_43
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 1967
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1e037509cac5de0800000000000000
+      internalID: -1343008852925161031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_44
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1930
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7262a728ae8640090800000000000000
+      internalID: -8069209275920407001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_45
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1921
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ebc9a4c34200c00800000000000000
+      internalID: 864730969823559180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 1824
+        width: 109
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7c688e6021e45c0800000000000000
+      internalID: -4229423179174066219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_47
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1932
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be741d5b79539f690800000000000000
+      internalID: -7567958773112682517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_48
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 1927
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfb41e40612e26f0800000000000000
+      internalID: -707591393940029475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_49
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1889
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98de0d5b009db6930800000000000000
+      internalID: 4137639279743528329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_50
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 493
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e6bbf1a6df666510800000000000000
+      internalID: 1542042890052286182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_51
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 488
+        width: 14
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9294485538e891df0800000000000000
+      internalID: -208979212969424599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_52
+      rect:
+        serializedVersion: 2
+        x: 1900
+        y: 490
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2643c53eab4b69db0800000000000000
+      internalID: -4785438839263185822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_53
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 475
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf4ad0beb097c7d0800000000000000
+      internalID: -2898188686504341573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_54
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 477
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5399af5a37a6a8c0800000000000000
+      internalID: -3988316550835104933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_55
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 464
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eae67ac3953c5280800000000000000
+      internalID: -9053302242048283935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_56
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 458
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c154ddf3fa79f80800000000000000
+      internalID: -8099812715972453298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_57
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 460
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb77c5b74e05adf60800000000000000
+      internalID: 8059843425385347007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_58
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 459
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a715af0a5e0fcc0800000000000000
+      internalID: -3679188416004523388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_59
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 461
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b6ff52ad19b8e4a0800000000000000
+      internalID: -6563792919963109703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_60
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 453
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261814e009114e950800000000000000
+      internalID: 6477321474477752674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_61
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 454
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3336ffc6592786400800000000000000
+      internalID: 317629759833989939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_62
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 453
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28cabc9b18bd0b30800000000000000
+      internalID: 4255259651668101164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_63
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 449
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c032e0d4fb72be0800000000000000
+      internalID: -1502021613034206109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_64
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 441
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dab90f80ede2cbd90800000000000000
+      internalID: -7080732982965658707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_65
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 453
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3556706194776dcc0800000000000000
+      internalID: -3686628089170270893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_66
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5e0ee131ab444e0800000000000000
+      internalID: -1998267743360457250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_67
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 431
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b321bfe7ea25c7de0800000000000000
+      internalID: -1334100480200338885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_68
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 432
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d25e2ecf5a585ed0800000000000000
+      internalID: -2425089031811476780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_69
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 422
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4cf947dc1316ca10800000000000000
+      internalID: 1929250504966798414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_70
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 427
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd430ddf467d2f0a0800000000000000
+      internalID: -6849175254522120996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_71
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 424
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a06659d05065560800000000000000
+      internalID: 7302029401727044175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_72
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 419
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fed1816584960e7f0800000000000000
+      internalID: -585352192155181585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_73
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 416
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8550e39e9241aa70800000000000000
+      internalID: 8836417192730842509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_74
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 416
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c243f6d0f25d785c0800000000000000
+      internalID: -4213164528316238804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_75
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 415
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6db3cb670a1eeb80800000000000000
+      internalID: -8363718838805349014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_76
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 403
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493548c35ea96de50800000000000000
+      internalID: 6833819793934799764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_77
+      rect:
+        serializedVersion: 2
+        x: 1854
+        y: 403
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a1a9c7fa5a3cc40800000000000000
+      internalID: 5531446940469434988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_78
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 401
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f065e1d78a385a0800000000000000
+      internalID: -6520182580169011415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_79
+      rect:
+        serializedVersion: 2
+        x: 1880
+        y: 407
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308eef30354788ba0800000000000000
+      internalID: -6086486996493080573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_80
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 404
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a564128eb2b33a0800000000000000
+      internalID: -6684700945910703588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_81
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 408
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0619730d5ef3af0800000000000000
+      internalID: -414359958246563664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_82
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 394
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f9b37d71620512b0800000000000000
+      internalID: -5614578742707635724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_83
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 385
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c84662bd29e545d0800000000000000
+      internalID: -3078798387762018103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_84
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 396
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e412bd83d24c76d0800000000000000
+      internalID: -2991442576098061086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_85
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 378
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ced98a8beca4e180800000000000000
+      internalID: -9086948020485235007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_86
+      rect:
+        serializedVersion: 2
+        x: 1994
+        y: 387
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a20d8f48cf524e770800000000000000
+      internalID: 8639071751696338986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_87
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 378
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20886504db301e460800000000000000
+      internalID: 7269095384915806210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ThermalNode_32_88
+      rect:
+        serializedVersion: 2
+        x: 1910
+        y: 369
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0dfd9dc69a66c40800000000000000
+      internalID: 5505273879483896031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ThermalNode_32_0: -7884335976137280143
+      ThermalNode_32_1: -1288493373165352753
+      ThermalNode_32_10: -4778746634340384008
+      ThermalNode_32_11: -1814765954260769229
+      ThermalNode_32_12: -2868891554833204738
+      ThermalNode_32_13: 6753416570120634382
+      ThermalNode_32_14: -4094463870398222472
+      ThermalNode_32_15: 7473756323970471577
+      ThermalNode_32_16: 3857834310958794340
+      ThermalNode_32_17: -5463664010004059163
+      ThermalNode_32_18: 9186782700733156179
+      ThermalNode_32_19: -7751985335521501283
+      ThermalNode_32_2: 3139604437017997137
+      ThermalNode_32_20: -8810920887420053968
+      ThermalNode_32_21: -152701353294893349
+      ThermalNode_32_22: -3847839628613835634
+      ThermalNode_32_23: -1024108590768459593
+      ThermalNode_32_24: 533070396461219416
+      ThermalNode_32_25: -3001675973339003908
+      ThermalNode_32_26: 3111711609790442708
+      ThermalNode_32_27: -5105582843820117300
+      ThermalNode_32_28: -9090902835024015929
+      ThermalNode_32_29: 7676082449336843273
+      ThermalNode_32_3: 2165596575507213744
+      ThermalNode_32_30: 4496560810677053698
+      ThermalNode_32_31: 3035862102671191982
+      ThermalNode_32_32: -7132936090807520596
+      ThermalNode_32_33: -4511615834666029805
+      ThermalNode_32_34: 8174475056364051612
+      ThermalNode_32_35: 1486468651682567350
+      ThermalNode_32_36: -5547970947803483976
+      ThermalNode_32_37: -2249396358354072294
+      ThermalNode_32_38: -3427592334089320614
+      ThermalNode_32_39: 6217445779733374288
+      ThermalNode_32_4: 5121146847284967518
+      ThermalNode_32_40: -6227702675828832823
+      ThermalNode_32_41: -554677133744902017
+      ThermalNode_32_42: -6227022192819566341
+      ThermalNode_32_43: -1343008852925161031
+      ThermalNode_32_44: -8069209275920407001
+      ThermalNode_32_45: 864730969823559180
+      ThermalNode_32_46: -4229423179174066219
+      ThermalNode_32_47: -7567958773112682517
+      ThermalNode_32_48: -707591393940029475
+      ThermalNode_32_49: 4137639279743528329
+      ThermalNode_32_5: 6154452740889580418
+      ThermalNode_32_50: 1542042890052286182
+      ThermalNode_32_51: -208979212969424599
+      ThermalNode_32_52: -4785438839263185822
+      ThermalNode_32_53: -2898188686504341573
+      ThermalNode_32_54: -3988316550835104933
+      ThermalNode_32_55: -9053302242048283935
+      ThermalNode_32_56: -8099812715972453298
+      ThermalNode_32_57: 8059843425385347007
+      ThermalNode_32_58: -3679188416004523388
+      ThermalNode_32_59: -6563792919963109703
+      ThermalNode_32_6: -54587792342573982
+      ThermalNode_32_60: 6477321474477752674
+      ThermalNode_32_61: 317629759833989939
+      ThermalNode_32_62: 4255259651668101164
+      ThermalNode_32_63: -1502021613034206109
+      ThermalNode_32_64: -7080732982965658707
+      ThermalNode_32_65: -3686628089170270893
+      ThermalNode_32_66: -1998267743360457250
+      ThermalNode_32_67: -1334100480200338885
+      ThermalNode_32_68: -2425089031811476780
+      ThermalNode_32_69: 1929250504966798414
+      ThermalNode_32_7: -395771109569902215
+      ThermalNode_32_70: -6849175254522120996
+      ThermalNode_32_71: 7302029401727044175
+      ThermalNode_32_72: -585352192155181585
+      ThermalNode_32_73: 8836417192730842509
+      ThermalNode_32_74: -4213164528316238804
+      ThermalNode_32_75: -8363718838805349014
+      ThermalNode_32_76: 6833819793934799764
+      ThermalNode_32_77: 5531446940469434988
+      ThermalNode_32_78: -6520182580169011415
+      ThermalNode_32_79: -6086486996493080573
+      ThermalNode_32_8: -6107601886809321819
+      ThermalNode_32_80: -6684700945910703588
+      ThermalNode_32_81: -414359958246563664
+      ThermalNode_32_82: -5614578742707635724
+      ThermalNode_32_83: -3078798387762018103
+      ThermalNode_32_84: -2991442576098061086
+      ThermalNode_32_85: -9086948020485235007
+      ThermalNode_32_86: 8639071751696338986
+      ThermalNode_32_87: 7269095384915806210
+      ThermalNode_32_88: 5505273879483896031
+      ThermalNode_32_9: 779381687319797944
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

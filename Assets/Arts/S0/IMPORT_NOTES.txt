@@ -1,0 +1,16 @@
+Sector0_BG_Far.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order -30, Wrap Mode Repeat, Mesh Type Full Rect
+Sector0_BG_Mid.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order -20, Wrap Mode Repeat, Mesh Type Full Rect
+Sector0_BG_Near.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order -15, Wrap Mode Repeat, Mesh Type Full Rect
+Sector0_Tiles_Foreground.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Multiple (Grid By Cell Size 32x32), Tilemap_Ground Order 0
+Prop_Sector0_FacilityEntrance.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Bottom
+Prop_Sector0_RockBoulder.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Bottom
+Prop_Sector0_Stalactite.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Top
+Prop_Sector0_WarningSign.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Bottom
+Prop_Sector0_MineLantern.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Center
+Prop_Sector0_CableRun.png: Texture Type Sprite (2D and UI), Point (no filter), Compression None, sRGB on, PPU 32, Sprite Single, Sorting Order 1, Pivot Bottom
+
+Tile layout (column, row; 0,0 = top-left). Rows 0-2 match the Sector 1-5 sheets except the variants listed.
+Row 0: floor left, floor middle, floor right, inner corner TL, inner corner TR, ramp rising right, ramp rising left, ore rock variant
+Row 1: wall (exposed left face), fill, wall (exposed right face), inner corner BL, inner corner BR, ceiling slope, ceiling slope mirrored, cracked fill variant
+Row 2: ceiling corner left, stone ceiling underside, ceiling corner right, hanging rock, hazard lip left, hazard lip right, horizontal timber, vertical timber
+Row 3: bridge left, bridge middle, bridge right, fill rock-to-steel, floor rock-to-steel, floor steel-to-rock, ceiling rock-to-steel, wall rock-to-steel (rock above, steel below)
